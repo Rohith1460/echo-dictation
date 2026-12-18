@@ -1,0 +1,8 @@
+models/
+data/
+dist/
+echo/_packkey.py
+__pycache__/
+*.pyc
+*.log
+*.db

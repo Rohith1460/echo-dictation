@@ -1,0 +1,12 @@
+faster-whisper>=1.2
+ctranslate2>=4.5
+tokenizers
+numpy
+scipy
+sounddevice
+pywebview>=5
+pystray
+pillow
+psutil
+onnxruntime
+sherpa-onnx   # noise filter and voice recognition
